@@ -1,0 +1,4 @@
+interface:
+  display_name: "值班片场 · 分镜 JSON"
+  short_description: "按科室和时长编写原创分镜，匹配表情原声并校验可导入的视频工程"
+  default_prompt: "请用 $clinic-video-json 写一集约 5 分钟的心内科值夜班原创剧情，核对医学出处并交付可编辑的工作台 JSON。"
