@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.mp4
+*.wav
+*.mp3
+*.zip
+*.json
+!references/demo.json
+*.jsonl
+.env*
+Projects/
+Library/
